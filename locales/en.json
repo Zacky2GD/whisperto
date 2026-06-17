@@ -1,0 +1,69 @@
+{
+  "nav": {
+    "create": "Create Confession",
+    "about": "About Us",
+    "home": "Home"
+  },
+  "landing": {
+    "tagline": "Say what your heart has been holding.",
+    "subtitle": "Send anonymous confessions. Let someone know they matter.",
+    "cta_create": "Create Confession",
+    "cta_about": "About Us"
+  },
+  "about": {
+    "title": "About WhisperTo",
+    "what_title": "What is WhisperTo?",
+    "what_body": "WhisperTo is an emotional communication platform that lets you send heartfelt, anonymous confessions to someone special — safely, beautifully, and without fear.",
+    "credits_title": "Credits",
+    "creator": "Creator",
+    "ai_dev": "AI Development",
+    "ai_ideation": "AI Ideation",
+    "deployment": "Deployment"
+  },
+  "create": {
+    "title": "Create Your Confession",
+    "step": "Step",
+    "of": "of",
+    "step1_title": "Who are you?",
+    "sender_label": "Your name (optional)",
+    "sender_placeholder": "Enter your name...",
+    "anonymous_toggle": "Send anonymously",
+    "step2_title": "Who is this for?",
+    "recipient_label": "Recipient's name",
+    "recipient_placeholder": "Enter their name...",
+    "step3_title": "Tell us about them",
+    "bio_label": "Class / School / Notes (optional)",
+    "bio_placeholder": "e.g. Class 12A, SMA Negeri 1...",
+    "step4_title": "Your message",
+    "message_label": "Confession message (optional)",
+    "message_placeholder": "Write what's in your heart...",
+    "step5_title": "Choose the experience",
+    "reveal_label": "Reveal Experience Mode",
+    "reveal_desc": "When enabled, your recipient gets a cinematic reveal moment when opening the link.",
+    "next": "Next",
+    "back": "Back",
+    "submit": "Create Confession",
+    "submitting": "Creating..."
+  },
+  "result": {
+    "title": "Your confession is ready ✨",
+    "subtitle": "Share this link with your recipient",
+    "copy": "Copy Link",
+    "copied": "Copied!",
+    "qr_title": "Or scan QR code",
+    "create_another": "Create Another"
+  },
+  "confession": {
+    "from": "From",
+    "to": "To",
+    "anonymous": "Anonymous",
+    "message_fallback": "This person has something special to tell you — they just couldn't find the words. But they thought of you.",
+    "reveal_title": "You received a confession 💌",
+    "reveal_subtitle": "Someone has something to say to you...",
+    "open": "Open",
+    "powered": "Powered by WhisperTo"
+  },
+  "lang": {
+    "select": "Language"
+  }
+}

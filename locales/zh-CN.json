@@ -1,0 +1,69 @@
+{
+  "nav": {
+    "create": "创建告白",
+    "about": "关于我们",
+    "home": "首页"
+  },
+  "landing": {
+    "tagline": "说出心中一直珍藏的话。",
+    "subtitle": "发送匿名告白，让某人知道他们对你的重要性。",
+    "cta_create": "创建告白",
+    "cta_about": "关于我们"
+  },
+  "about": {
+    "title": "关于 WhisperTo",
+    "what_title": "WhisperTo 是什么？",
+    "what_body": "WhisperTo 是一个情感交流平台，让你可以安全、美好、无所畏惧地向特别的人发送真诚的匿名告白。",
+    "credits_title": "致谢",
+    "creator": "创作者",
+    "ai_dev": "AI 开发",
+    "ai_ideation": "AI 创意",
+    "deployment": "部署"
+  },
+  "create": {
+    "title": "创建你的告白",
+    "step": "第",
+    "of": "步，共",
+    "step1_title": "你是谁？",
+    "sender_label": "你的名字（可选）",
+    "sender_placeholder": "输入你的名字...",
+    "anonymous_toggle": "匿名发送",
+    "step2_title": "这是给谁的？",
+    "recipient_label": "收件人姓名",
+    "recipient_placeholder": "输入对方的名字...",
+    "step3_title": "介绍一下他们",
+    "bio_label": "班级 / 学校 / 备注（可选）",
+    "bio_placeholder": "例如：高三一班，XX中学...",
+    "step4_title": "你的留言",
+    "message_label": "告白内容（可选）",
+    "message_placeholder": "写下心里的话...",
+    "step5_title": "选择体验方式",
+    "reveal_label": "电影式揭示模式",
+    "reveal_desc": "开启后，收件人打开链接时将获得电影感的揭示体验。",
+    "next": "下一步",
+    "back": "返回",
+    "submit": "创建告白",
+    "submitting": "创建中..."
+  },
+  "result": {
+    "title": "你的告白已准备好 ✨",
+    "subtitle": "将此链接分享给收件人",
+    "copy": "复制链接",
+    "copied": "已复制！",
+    "qr_title": "或扫描二维码",
+    "create_another": "再创建一个"
+  },
+  "confession": {
+    "from": "来自",
+    "to": "致",
+    "anonymous": "匿名",
+    "message_fallback": "有人有一些特别的话想对你说——只是他们找不到合适的词语。但他们一直在想着你。",
+    "reveal_title": "你收到了一封告白 💌",
+    "reveal_subtitle": "有人想对你说...",
+    "open": "打开",
+    "powered": "由 WhisperTo 提供支持"
+  },
+  "lang": {
+    "select": "语言"
+  }
+}

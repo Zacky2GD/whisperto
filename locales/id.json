@@ -1,0 +1,69 @@
+{
+  "nav": {
+    "create": "Buat Pengakuan",
+    "about": "Tentang Kami",
+    "home": "Beranda"
+  },
+  "landing": {
+    "tagline": "Ucapkan apa yang selama ini disimpan hatimu.",
+    "subtitle": "Kirim pengakuan anonim. Biarkan seseorang tahu betapa berartinya mereka.",
+    "cta_create": "Buat Pengakuan",
+    "cta_about": "Tentang Kami"
+  },
+  "about": {
+    "title": "Tentang WhisperTo",
+    "what_title": "Apa itu WhisperTo?",
+    "what_body": "WhisperTo adalah platform komunikasi emosional yang memungkinkan kamu mengirimkan pengakuan tulus dan anonim kepada seseorang yang spesial — dengan aman, indah, dan tanpa rasa takut.",
+    "credits_title": "Kredit",
+    "creator": "Pembuat",
+    "ai_dev": "Pengembangan AI",
+    "ai_ideation": "Ideasi AI",
+    "deployment": "Deployment"
+  },
+  "create": {
+    "title": "Buat Pengakuanmu",
+    "step": "Langkah",
+    "of": "dari",
+    "step1_title": "Siapa kamu?",
+    "sender_label": "Namamu (opsional)",
+    "sender_placeholder": "Masukkan namamu...",
+    "anonymous_toggle": "Kirim secara anonim",
+    "step2_title": "Ini untuk siapa?",
+    "recipient_label": "Nama penerima",
+    "recipient_placeholder": "Masukkan nama mereka...",
+    "step3_title": "Ceritakan tentang mereka",
+    "bio_label": "Kelas / Sekolah / Catatan (opsional)",
+    "bio_placeholder": "Contoh: Kelas 12A, SMA Negeri 1...",
+    "step4_title": "Pesanmu",
+    "message_label": "Pesan pengakuan (opsional)",
+    "message_placeholder": "Tulis apa yang ada di hatimu...",
+    "step5_title": "Pilih pengalaman",
+    "reveal_label": "Mode Reveal Sinematik",
+    "reveal_desc": "Jika diaktifkan, penerima akan mendapatkan momen reveal sinematik saat membuka link.",
+    "next": "Lanjut",
+    "back": "Kembali",
+    "submit": "Buat Pengakuan",
+    "submitting": "Membuat..."
+  },
+  "result": {
+    "title": "Pengakuanmu siap ✨",
+    "subtitle": "Bagikan link ini kepada penerimamu",
+    "copy": "Salin Link",
+    "copied": "Tersalin!",
+    "qr_title": "Atau scan QR code",
+    "create_another": "Buat Lagi"
+  },
+  "confession": {
+    "from": "Dari",
+    "to": "Untuk",
+    "anonymous": "Anonim",
+    "message_fallback": "Seseorang punya sesuatu yang spesial untukmu — mereka hanya tak bisa menemukan kata-katanya. Tapi mereka memikirkanmu.",
+    "reveal_title": "Kamu mendapatkan pengakuan 💌",
+    "reveal_subtitle": "Seseorang ingin menyampaikan sesuatu untukmu...",
+    "open": "Buka",
+    "powered": "Didukung oleh WhisperTo"
+  },
+  "lang": {
+    "select": "Bahasa"
+  }
+}

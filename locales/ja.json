@@ -1,0 +1,69 @@
+{
+  "nav": {
+    "create": "告白を作成",
+    "about": "私たちについて",
+    "home": "ホーム"
+  },
+  "landing": {
+    "tagline": "ずっと心に秘めていた言葉を、届けよう。",
+    "subtitle": "匿名の告白を送って、あの人に大切さを伝えよう。",
+    "cta_create": "告白を作成",
+    "cta_about": "私たちについて"
+  },
+  "about": {
+    "title": "WhisperTo について",
+    "what_title": "WhisperTo とは？",
+    "what_body": "WhisperToは、大切な人に安全に、美しく、恐れることなく匿名で心のこもった告白を送ることができる感情コミュニケーションプラットフォームです。",
+    "credits_title": "クレジット",
+    "creator": "制作者",
+    "ai_dev": "AI 開発",
+    "ai_ideation": "AI アイデア",
+    "deployment": "デプロイ"
+  },
+  "create": {
+    "title": "告白を作成する",
+    "step": "ステップ",
+    "of": "/",
+    "step1_title": "あなたは誰？",
+    "sender_label": "あなたの名前（任意）",
+    "sender_placeholder": "名前を入力...",
+    "anonymous_toggle": "匿名で送る",
+    "step2_title": "誰に送りますか？",
+    "recipient_label": "受取人の名前",
+    "recipient_placeholder": "相手の名前を入力...",
+    "step3_title": "相手について教えてください",
+    "bio_label": "クラス / 学校 / メモ（任意）",
+    "bio_placeholder": "例：3年1組、〇〇高校...",
+    "step4_title": "メッセージ",
+    "message_label": "告白メッセージ（任意）",
+    "message_placeholder": "心の中にある言葉を書いてください...",
+    "step5_title": "体験を選んでください",
+    "reveal_label": "シネマティック・リビールモード",
+    "reveal_desc": "有効にすると、受取人がリンクを開いたときに映画のようなリビール体験ができます。",
+    "next": "次へ",
+    "back": "戻る",
+    "submit": "告白を作成",
+    "submitting": "作成中..."
+  },
+  "result": {
+    "title": "告白の準備ができました ✨",
+    "subtitle": "このリンクを相手に送りましょう",
+    "copy": "リンクをコピー",
+    "copied": "コピーしました！",
+    "qr_title": "またはQRコードをスキャン",
+    "create_another": "もう一つ作る"
+  },
+  "confession": {
+    "from": "From",
+    "to": "To",
+    "anonymous": "匿名",
+    "message_fallback": "誰かがあなたに特別なことを伝えたいと思っています——言葉が見つからなかっただけ。でも、ずっとあなたのことを想っていました。",
+    "reveal_title": "告白が届きました 💌",
+    "reveal_subtitle": "誰かがあなたに伝えたいことがあるようです...",
+    "open": "開く",
+    "powered": "Powered by WhisperTo"
+  },
+  "lang": {
+    "select": "言語"
+  }
+}
